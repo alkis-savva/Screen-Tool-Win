@@ -1,0 +1,8 @@
+# Built by build.cmd
+*.exe
+# Personal: settings, log and kept pictures
+*.ini
+*.log
+Recent screenshots/
+Recordings/
+Recording test/
