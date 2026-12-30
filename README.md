@@ -2,7 +2,7 @@
 
 Screen Tool Win is a portable Windows 11 screenshot tool and screen recorder. Annotate screenshots, copy text with OCR, or record MP4 video with system audio and microphone input.
 
-**[Download ScreenToolWin.exe](https://github.com/Alkouras/Screen-Tool-Win/releases/latest/download/ScreenToolWin.exe)** · No installation required. Save it in a writable folder.
+**[Download ScreenToolWin.exe](https://github.com/alkis-savva/Screen-Tool-Win/releases/latest/download/ScreenToolWin.exe)** · No installation required. Save it in a writable folder.
 
 ## Use
 
